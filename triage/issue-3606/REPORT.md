@@ -2,7 +2,8 @@
 
 Relates to #3606.
 
-**Verdict:** inconclusive: requires a license.  
+**Verdict:** inconclusive: requires a license.
+
 **Confidence:** high that licensing blocks this test; the reported bug remains unverified.
 
 ## Environment
